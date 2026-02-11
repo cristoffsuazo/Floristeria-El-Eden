@@ -1,6 +1,6 @@
 // Lista de productos
 const productos = [
-    { nombre: "Arreglo de Rosas y Lirios", precio: 900, img: "/img/flor_1.jpeg" },
+    { nombre: "Arreglo de Rosas y Lirios", precio: 900, img: "img/flor_1.jpeg" },
     { nombre: "Girasoles", precio: 900, img: "/img/flor_2.jpeg" },
     { nombre: "Rosas", precio: 900, img: "/img/flor_3.jpeg" },
     { nombre: "Rosas, Margaritas y Ecucalipto", precio: 850, img: "/img/flor_4.jpeg" },
