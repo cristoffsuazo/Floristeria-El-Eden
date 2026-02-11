@@ -1,0 +1,113 @@
+body {
+        /* Usaremos una imagen de fondo que resalte más */
+        background-image: url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=2070&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+
+        /* IMPORTANTE: Esto asegura que el body siempre sea alto */
+        min-height: 100vh; 
+        margin: 0;
+        padding: 40px 0; /* Espacio arriba y abajo para ver el fondo */
+    }
+
+    .glass-container {
+        background: rgba(255, 255, 255, 0.9); /* Un poco más sólido para que se lea bien */
+        backdrop-filter: blur(8px);
+        border-radius: 20px;
+        padding: 40px;
+        /* Reducimos el ancho máximo para que el fondo se vea a los lados */
+        max-width: 90%; 
+        margin: 0 auto; /* Centra el cuadro */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* Esto ayuda a que las imágenes de las flores no se vean cortadas */
+    .card-img-top {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .btn-outline-dark {
+    border-color: #198754; /* Color verde de Bootstrap */
+    color: #198754;
+}
+
+.btn-outline-dark:hover {
+    background-color: #198754;
+    border-color: #198754;
+    color: white;
+}
+
+h2.text-success {
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    letter-spacing: 1px;
+}
+
+.btn-success {
+    background-color: #25d366; /* El color oficial de WhatsApp */
+    border: none;
+    font-weight: 500;
+}
+
+.btn-success:hover {
+    background-color: #128c7e; /* Un verde más oscuro al pasar el mouse */
+}
+
+
+/*Realce para citas y versiculo*/
+
+/* Estilos para el realce de las citas */
+.slogan {
+    font-size: 1.1rem;
+    color: #888 !important;
+    margin-bottom: 30px !important;
+}
+
+.bible-verse {
+    background-color: rgba(25, 135, 84, 0.05); /* Un fondo verde casi invisible */
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 4px solid #198754; /* Una línea elegante a la izquierda */
+    margin-bottom: 50px !important;
+}
+
+.bible-verse p {
+    font-family: 'Georgia', serif; /* Una fuente con serifa para que parezca libro */
+    font-size: 1.3rem;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+.bible-verse span {
+    color: #198754;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+
+/*Logo de la web*/
+
+.logo-tienda {
+    width: 210px;  /* Puedes ajustar el tamaño aquí */
+    height: 210px;
+    object-fit: cover;
+    border-radius: 50%; /* Esto hace que el logo sea circular */
+    border: 2px solid #198754; /* Un borde verde fino para que resalte */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Ajuste para móviles: si la pantalla es pequeña, el logo se pone arriba del título */
+@media (max-width: 576px) {
+    .d-flex.align-items-center {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo-tienda {
+        margin-right: 0 !important;
+        margin-bottom: 10px;
+    }
+}
+
